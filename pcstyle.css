@@ -1,0 +1,60 @@
+header {
+  position: relative; /* 位置調整のため */
+  padding: 30px; /* 上下の余白 */
+  background-color: rgba(30,144,255,0.4);
+  border-bottom: 1px solid #ffffff;
+}
+
+header h1 {
+  font-size: 45px; /* タイトルのサイズを大きく */
+  font-weight: bold; /* 太字にする */
+  margin: 20px;
+}
+
+header a,header a:hover,header a:visited{
+    text-decoration: none;
+    color: 	#E45A22;
+}
+
+body {
+    background-color: #EFE8DD;
+}
+
+#index {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+#main {
+  width: 750px;
+  margin: 0 auto;
+}
+
+/*カラム設定*/
+
+#container {
+  display: flex;
+}
+
+#left, #main, #right {
+  padding: 10px;
+}
+
+#left {
+  width: 25%;
+}
+
+#main {
+  width: 50%;
+}
+
+#right {
+  width: 25%;
+}
+
+/*カラム設定終わり*/
+
+footer {
+  padding: 10px;
+  padding-left: 50px;
+}
