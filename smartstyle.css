@@ -6,7 +6,7 @@ header {
 }
 
 header h1 {
-  font-size: 45px; /* タイトルのサイズを大きく */
+  font-size: 30px; /* タイトルのサイズを大きく */
   font-weight: bold; /* 太字にする */
   margin: 20px;
 }
